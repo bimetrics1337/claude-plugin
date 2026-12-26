@@ -1,0 +1,14 @@
+{
+  "name": "bimetrics",
+  "version": "0.1.0",
+  "description": "Finde fehlende Belege und prüfe deine Buchhaltung vor dem DATEV-Export. Beide Abläufe lesen nur Daten aus bimetrics.",
+  "author": {
+    "name": "bimetrics GmbH",
+    "url": "https://bimetrics.de"
+  },
+  "homepage": "https://bimetrics.de/mcp",
+  "privacyPolicyUrl": "https://bimetrics.de/datenschutz#mcp",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": ["buchhaltung", "belege", "bankumsätze", "zahlungsabgleich", "monatsabschluss", "datev"]
+}

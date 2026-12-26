@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bimetrics": {
+      "type": "http",
+      "url": "https://app.bimetrics.de/mcp"
+    }
+  }
+}
