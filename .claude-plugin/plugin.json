@@ -1,5 +1,6 @@
 {
   "name": "bimetrics",
+  "displayName": "bimetrics",
   "version": "0.1.0",
   "description": "Finde fehlende Belege und prüfe deine Buchhaltung vor dem DATEV-Export. Beide Abläufe lesen nur Daten aus bimetrics.",
   "author": {
@@ -7,6 +8,10 @@
     "url": "https://bimetrics.de"
   },
   "homepage": "https://bimetrics.de/mcp",
+  "repository": "https://github.com/bimetrics1337/claude-plugin",
+  "supportUrl": "https://bimetrics.de/hilfe",
+  "documentationUrl": "https://developer.bimetrics.de/mcp",
+  "termsOfServiceUrl": "https://bimetrics.de/agb",
   "privacyPolicyUrl": "https://bimetrics.de/datenschutz#mcp",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
